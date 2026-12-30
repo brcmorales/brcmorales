@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="280" viewBox="0 0 1120 280" role="img" aria-labelledby="title desc">
+<title id="title">Fabrício Morales — Software, Cibersegurança e Dados</title><desc id="desc">Capa de portfólio em grafite, azul e verde.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101923"/><stop offset="1" stop-color="#152d38"/></linearGradient><linearGradient id="line"><stop stop-color="#58a6ff"/><stop offset="1" stop-color="#3ddc97"/></linearGradient><pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" stroke="#7697b3" opacity=".09" fill="none"/></pattern></defs>
+<rect width="1120" height="280" rx="24" fill="url(#bg)"/><rect width="1120" height="280" rx="24" fill="url(#grid)"/>
+<path d="M68 48H254" stroke="url(#line)" stroke-width="5" stroke-linecap="round"/><text x="68" y="83" fill="#9ab6cd" font-size="15" font-family="Arial,sans-serif" letter-spacing="4">PORTFÓLIO PROFISSIONAL</text>
+<text x="68" y="147" fill="#f1f6fc" font-size="55" font-weight="700" font-family="Arial,sans-serif">Fabrício Morales</text>
+<text x="70" y="190" fill="#78baff" font-size="24" font-weight="600" font-family="Arial,sans-serif">Software</text><circle cx="186" cy="183" r="3.5" fill="#3ddc97"/><text x="199" y="190" fill="#edf5f8" font-size="24" font-family="Arial,sans-serif">Cibersegurança</text><circle cx="390" cy="183" r="3.5" fill="#3ddc97"/><text x="405" y="190" fill="#73e1af" font-size="24" font-family="Arial,sans-serif">Dados</text>
+<text x="70" y="233" fill="#b5c7d7" font-size="17" font-family="Arial,sans-serif">ADS  •  Python  •  TypeScript  •  SQL  •  APIs REST  •  Testes</text>
+<g fill="none" stroke-width="2" opacity=".8"><path d="M819 62h107l47 47v95H819z" stroke="#78baff"/><path d="M926 62v47h47" stroke="#78baff"/><path d="m858 128-15 15 15 15m76-30 15 15-15 15m-36-35-15 40" stroke="#3ddc97" stroke-linecap="round" stroke-linejoin="round"/><path d="M807 204h-25v-92h-26m217 92h36v-39h44" stroke="#6ca9d4" stroke-dasharray="4 5"/><circle cx="756" cy="112" r="4" fill="#78baff"/><circle cx="1053" cy="165" r="4" fill="#3ddc97"/></g>
+</svg>
